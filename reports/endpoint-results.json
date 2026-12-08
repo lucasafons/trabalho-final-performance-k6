@@ -1,0 +1,1222 @@
+[
+  {
+    "directory": "reports/smoke",
+    "firstRequest": "2026-12-08T15:36:18.4740175-03:00",
+    "lastRequest": "2026-12-08T15:36:24.8435124-03:00",
+    "requestsByPhase": {
+      "setup": 2,
+      "journey": 33,
+      "teardown": 2
+    },
+    "iterations": 1,
+    "droppedIterations": 0,
+    "scriptErrors": 0,
+    "transportErrors": 0,
+    "checksPassed": 74,
+    "checksFailed": 0,
+    "maxVUs": 1,
+    "dataset": {
+      "notebooks": 2,
+      "smartphones": 2,
+      "headphones": 2,
+      "livros": 2,
+      "calcados": 2
+    },
+    "skipped": {},
+    "endpoints": {
+      "auth.login": {
+        "methodAndPath": "POST /auth/login",
+        "requests": 1,
+        "statuses": {
+          "200": 1
+        },
+        "responses": 1,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 51.4094,
+        "p95Ms": 51.4094,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "auth.me": {
+        "methodAndPath": "GET /auth/me",
+        "requests": 1,
+        "statuses": {
+          "200": 1
+        },
+        "responses": 1,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 1.9915,
+        "p95Ms": 1.9915,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "auth.register": {
+        "methodAndPath": "POST /auth/register",
+        "requests": 1,
+        "statuses": {
+          "201": 1
+        },
+        "responses": 1,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 50.4681,
+        "p95Ms": 50.4681,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.add": {
+        "methodAndPath": "POST /cart/items",
+        "requests": 1,
+        "statuses": {
+          "201": 1
+        },
+        "responses": 1,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 3.2649,
+        "p95Ms": 3.2649,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.clear": {
+        "methodAndPath": "DELETE /cart",
+        "requests": 1,
+        "statuses": {
+          "204": 1
+        },
+        "responses": 1,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 1.5142,
+        "p95Ms": 1.5142,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.get": {
+        "methodAndPath": "GET /cart",
+        "requests": 2,
+        "statuses": {
+          "200": 2
+        },
+        "responses": 2,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 1.5498,
+        "p95Ms": 1.58274,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.update": {
+        "methodAndPath": "PATCH /cart/items/:productId",
+        "requests": 1,
+        "statuses": {
+          "200": 1
+        },
+        "responses": 1,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 3.5323,
+        "p95Ms": 3.5323,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "orders.create": {
+        "methodAndPath": "POST /orders",
+        "requests": 1,
+        "statuses": {
+          "201": 1
+        },
+        "responses": 1,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 53.2957,
+        "p95Ms": 53.2957,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "orders.detail": {
+        "methodAndPath": "GET /orders/:id",
+        "requests": 1,
+        "statuses": {
+          "200": 1
+        },
+        "responses": 1,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 2.2135,
+        "p95Ms": 2.2135,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "orders.list": {
+        "methodAndPath": "GET /orders",
+        "requests": 1,
+        "statuses": {
+          "200": 1
+        },
+        "responses": 1,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 61.7529,
+        "p95Ms": 61.7529,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "products.detail": {
+        "methodAndPath": "GET /products/:id",
+        "requests": 5,
+        "statuses": {
+          "200": 5
+        },
+        "responses": 5,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 0.82772,
+        "p95Ms": 1.287,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "products.list": {
+        "methodAndPath": "GET /products",
+        "requests": 5,
+        "statuses": {
+          "200": 5
+        },
+        "responses": 5,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 61.55505999999999,
+        "p95Ms": 65.75832,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "products.search": {
+        "methodAndPath": "GET /search/products",
+        "requests": 5,
+        "statuses": {
+          "200": 5
+        },
+        "responses": 5,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 60.24219999999999,
+        "p95Ms": 61.32274,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "products.stock": {
+        "methodAndPath": "GET /products/:id/stock",
+        "requests": 6,
+        "statuses": {
+          "200": 6
+        },
+        "responses": 6,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 1.1059166666666667,
+        "p95Ms": 1.7000000000000002,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "status.get": {
+        "methodAndPath": "GET /status",
+        "requests": 1,
+        "statuses": {
+          "200": 1
+        },
+        "responses": 1,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 1.6294,
+        "p95Ms": 1.6294,
+        "latencySlo": true,
+        "errorSlo": true
+      }
+    }
+  },
+  {
+    "directory": "reports/closed",
+    "firstRequest": "2026-12-08T15:36:45.8537076-03:00",
+    "lastRequest": "2026-12-08T15:37:44.3209968-03:00",
+    "requestsByPhase": {
+      "setup": 2,
+      "journey": 3130,
+      "teardown": 2
+    },
+    "iterations": 520,
+    "droppedIterations": 0,
+    "scriptErrors": 0,
+    "transportErrors": 0,
+    "checksPassed": 6042,
+    "checksFailed": 113,
+    "maxVUs": 24,
+    "dataset": {
+      "notebooks": 208,
+      "smartphones": 208,
+      "headphones": 208,
+      "livros": 208,
+      "calcados": 208
+    },
+    "skipped": {
+      "orders.detail: order_not_confirmed": 94
+    },
+    "endpoints": {
+      "auth.login": {
+        "methodAndPath": "POST /auth/login",
+        "requests": 142,
+        "statuses": {
+          "200": 142
+        },
+        "responses": 142,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 167.52447464788733,
+        "p95Ms": 489.9134749999999,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "auth.me": {
+        "methodAndPath": "GET /auth/me",
+        "requests": 142,
+        "statuses": {
+          "200": 142
+        },
+        "responses": 142,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 52.778261267605636,
+        "p95Ms": 232.77965999999975,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "auth.register": {
+        "methodAndPath": "POST /auth/register",
+        "requests": 142,
+        "statuses": {
+          "201": 142
+        },
+        "responses": 142,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 256.13509999999997,
+        "p95Ms": 1412.147334999997,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.add": {
+        "methodAndPath": "POST /cart/items",
+        "requests": 104,
+        "statuses": {
+          "201": 104
+        },
+        "responses": 104,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 46.34220192307692,
+        "p95Ms": 137.98083999999997,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.clear": {
+        "methodAndPath": "DELETE /cart",
+        "requests": 94,
+        "statuses": {
+          "204": 94
+        },
+        "responses": 94,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 17.49805106382979,
+        "p95Ms": 101.70383499999993,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.get": {
+        "methodAndPath": "GET /cart",
+        "requests": 104,
+        "statuses": {
+          "200": 104
+        },
+        "responses": 104,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 34.17807788461538,
+        "p95Ms": 181.51169999999976,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.update": {
+        "methodAndPath": "PATCH /cart/items/:productId",
+        "requests": 104,
+        "statuses": {
+          "200": 104
+        },
+        "responses": 104,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 29.732492307692308,
+        "p95Ms": 146.47253499999988,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "orders.create": {
+        "methodAndPath": "POST /orders",
+        "requests": 104,
+        "statuses": {
+          "201": 10,
+          "503": 94
+        },
+        "responses": 104,
+        "appErrors": 94,
+        "transportErrors": 0,
+        "appErrorRate": 0.9038461538461539,
+        "avgMs": 95.94981826923075,
+        "p95Ms": 281.9202149999999,
+        "latencySlo": true,
+        "errorSlo": false
+      },
+      "orders.detail": {
+        "methodAndPath": "GET /orders/:id",
+        "requests": 10,
+        "statuses": {
+          "200": 10
+        },
+        "responses": 10,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 20.12086,
+        "p95Ms": 88.71023999999991,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "orders.list": {
+        "methodAndPath": "GET /orders",
+        "requests": 104,
+        "statuses": {
+          "200": 85,
+          "503": 19
+        },
+        "responses": 104,
+        "appErrors": 19,
+        "transportErrors": 0,
+        "appErrorRate": 0.18269230769230768,
+        "avgMs": 89.89468846153846,
+        "p95Ms": 206.26944499999996,
+        "latencySlo": true,
+        "errorSlo": false
+      },
+      "products.detail": {
+        "methodAndPath": "GET /products/:id",
+        "requests": 520,
+        "statuses": {
+          "200": 520
+        },
+        "responses": 520,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 43.10298942307691,
+        "p95Ms": 184.41533499999844,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "products.list": {
+        "methodAndPath": "GET /products",
+        "requests": 520,
+        "statuses": {
+          "200": 520
+        },
+        "responses": 520,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 604.7777344230766,
+        "p95Ms": 975.1916949999999,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "products.search": {
+        "methodAndPath": "GET /search/products",
+        "requests": 520,
+        "statuses": {
+          "200": 520
+        },
+        "responses": 520,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 847.7655378846159,
+        "p95Ms": 2094.263725,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "products.stock": {
+        "methodAndPath": "GET /products/:id/stock",
+        "requests": 520,
+        "statuses": {
+          "200": 520
+        },
+        "responses": 520,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 35.831684807692326,
+        "p95Ms": 158.5433849999999,
+        "latencySlo": true,
+        "errorSlo": true
+      }
+    }
+  },
+  {
+    "directory": "reports/open",
+    "firstRequest": "2026-12-08T15:37:49.1694069-03:00",
+    "lastRequest": "2026-12-08T15:38:42.1784436-03:00",
+    "requestsByPhase": {
+      "setup": 2,
+      "journey": 4533,
+      "teardown": 2
+    },
+    "iterations": 761,
+    "droppedIterations": 410,
+    "scriptErrors": 0,
+    "transportErrors": 7,
+    "checksPassed": 8648,
+    "checksFailed": 213,
+    "maxVUs": 220,
+    "dataset": {
+      "smartphones": 304,
+      "notebooks": 306,
+      "headphones": 304,
+      "livros": 304,
+      "calcados": 304
+    },
+    "skipped": {
+      "orders.detail: order_not_confirmed": 122,
+      "auth.login: register_failed": 7,
+      "auth.me: session_unavailable": 7,
+      "orders.create: session_unavailable": 7
+    },
+    "endpoints": {
+      "auth.login": {
+        "methodAndPath": "POST /auth/login",
+        "requests": 202,
+        "statuses": {
+          "200": 202
+        },
+        "responses": 202,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 2258.1497757425736,
+        "p95Ms": 7095.37184,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "auth.me": {
+        "methodAndPath": "GET /auth/me",
+        "requests": 202,
+        "statuses": {
+          "200": 202
+        },
+        "responses": 202,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 908.286156930693,
+        "p95Ms": 2751.0980149999996,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "auth.register": {
+        "methodAndPath": "POST /auth/register",
+        "requests": 209,
+        "statuses": {
+          "0": 7,
+          "201": 202
+        },
+        "responses": 202,
+        "appErrors": 0,
+        "transportErrors": 7,
+        "appErrorRate": 0,
+        "avgMs": 3272.5469306930677,
+        "p95Ms": 8459.122930000001,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "cart.add": {
+        "methodAndPath": "POST /cart/items",
+        "requests": 146,
+        "statuses": {
+          "201": 146
+        },
+        "responses": 146,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 966.9019376712325,
+        "p95Ms": 2489.863175,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "cart.clear": {
+        "methodAndPath": "DELETE /cart",
+        "requests": 122,
+        "statuses": {
+          "204": 122
+        },
+        "responses": 122,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 607.4897016393444,
+        "p95Ms": 1992.36293,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "cart.get": {
+        "methodAndPath": "GET /cart",
+        "requests": 146,
+        "statuses": {
+          "200": 146
+        },
+        "responses": 146,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 753.2015164383564,
+        "p95Ms": 2150.439425,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "cart.update": {
+        "methodAndPath": "PATCH /cart/items/:productId",
+        "requests": 146,
+        "statuses": {
+          "200": 146
+        },
+        "responses": 146,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 894.844303424657,
+        "p95Ms": 2715.889275,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "orders.create": {
+        "methodAndPath": "POST /orders",
+        "requests": 146,
+        "statuses": {
+          "201": 24,
+          "503": 122
+        },
+        "responses": 146,
+        "appErrors": 122,
+        "transportErrors": 0,
+        "appErrorRate": 0.8356164383561644,
+        "avgMs": 1653.054570547945,
+        "p95Ms": 4301.6440250000005,
+        "latencySlo": false,
+        "errorSlo": false
+      },
+      "orders.detail": {
+        "methodAndPath": "GET /orders/:id",
+        "requests": 24,
+        "statuses": {
+          "200": 24
+        },
+        "responses": 24,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 1007.5876708333335,
+        "p95Ms": 4384.589304999997,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "orders.list": {
+        "methodAndPath": "GET /orders",
+        "requests": 146,
+        "statuses": {
+          "200": 62,
+          "503": 84
+        },
+        "responses": 146,
+        "appErrors": 84,
+        "transportErrors": 0,
+        "appErrorRate": 0.5753424657534246,
+        "avgMs": 1164.7900499999985,
+        "p95Ms": 3391.5395,
+        "latencySlo": false,
+        "errorSlo": false
+      },
+      "products.detail": {
+        "methodAndPath": "GET /products/:id",
+        "requests": 761,
+        "statuses": {
+          "200": 761
+        },
+        "responses": 761,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 1077.2240056504613,
+        "p95Ms": 3052.1068,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "products.list": {
+        "methodAndPath": "GET /products",
+        "requests": 761,
+        "statuses": {
+          "200": 761
+        },
+        "responses": 761,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 3320.144602496721,
+        "p95Ms": 5878.3871,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "products.search": {
+        "methodAndPath": "GET /search/products",
+        "requests": 761,
+        "statuses": {
+          "200": 761
+        },
+        "responses": 761,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 3277.191464126147,
+        "p95Ms": 6088.3702,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "products.stock": {
+        "methodAndPath": "GET /products/:id/stock",
+        "requests": 761,
+        "statuses": {
+          "200": 761
+        },
+        "responses": 761,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 1009.8108541392897,
+        "p95Ms": 2733.6072,
+        "latencySlo": false,
+        "errorSlo": true
+      }
+    }
+  },
+  {
+    "directory": "reports/open-repeat",
+    "firstRequest": "2026-12-08T15:38:44.5211856-03:00",
+    "lastRequest": "2026-12-08T15:39:44.982555-03:00",
+    "requestsByPhase": {
+      "setup": 2,
+      "journey": 6122,
+      "teardown": 2
+    },
+    "iterations": 1016,
+    "droppedIterations": 155,
+    "scriptErrors": 0,
+    "transportErrors": 0,
+    "checksPassed": 11690,
+    "checksFailed": 281,
+    "maxVUs": 220,
+    "dataset": {
+      "notebooks": 408,
+      "smartphones": 406,
+      "headphones": 406,
+      "livros": 406,
+      "calcados": 406
+    },
+    "skipped": {
+      "orders.detail: order_not_confirmed": 176
+    },
+    "endpoints": {
+      "auth.login": {
+        "methodAndPath": "POST /auth/login",
+        "requests": 278,
+        "statuses": {
+          "200": 278
+        },
+        "responses": 278,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 1670.0031000000008,
+        "p95Ms": 4420.914639999989,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "auth.me": {
+        "methodAndPath": "GET /auth/me",
+        "requests": 278,
+        "statuses": {
+          "200": 278
+        },
+        "responses": 278,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 570.9243215827335,
+        "p95Ms": 1615.410335,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "auth.register": {
+        "methodAndPath": "POST /auth/register",
+        "requests": 278,
+        "statuses": {
+          "201": 278
+        },
+        "responses": 278,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 2568.705522302157,
+        "p95Ms": 5450.120355,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "cart.add": {
+        "methodAndPath": "POST /cart/items",
+        "requests": 204,
+        "statuses": {
+          "201": 204
+        },
+        "responses": 204,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 790.1028598039219,
+        "p95Ms": 2923.9165,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "cart.clear": {
+        "methodAndPath": "DELETE /cart",
+        "requests": 176,
+        "statuses": {
+          "204": 176
+        },
+        "responses": 176,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 494.5133261363633,
+        "p95Ms": 2019.248325,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "cart.get": {
+        "methodAndPath": "GET /cart",
+        "requests": 204,
+        "statuses": {
+          "200": 204
+        },
+        "responses": 204,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 629.7031946078431,
+        "p95Ms": 3066.7702449999997,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "cart.update": {
+        "methodAndPath": "PATCH /cart/items/:productId",
+        "requests": 204,
+        "statuses": {
+          "200": 204
+        },
+        "responses": 204,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 770.7969647058818,
+        "p95Ms": 2788.0351399999936,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "orders.create": {
+        "methodAndPath": "POST /orders",
+        "requests": 204,
+        "statuses": {
+          "201": 28,
+          "503": 176
+        },
+        "responses": 204,
+        "appErrors": 176,
+        "transportErrors": 0,
+        "appErrorRate": 0.8627450980392157,
+        "avgMs": 1524.4927210784317,
+        "p95Ms": 3538.4816100000003,
+        "latencySlo": false,
+        "errorSlo": false
+      },
+      "orders.detail": {
+        "methodAndPath": "GET /orders/:id",
+        "requests": 28,
+        "statuses": {
+          "200": 28
+        },
+        "responses": 28,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 737.1299250000001,
+        "p95Ms": 3472.9784299999965,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "orders.list": {
+        "methodAndPath": "GET /orders",
+        "requests": 204,
+        "statuses": {
+          "200": 99,
+          "503": 105
+        },
+        "responses": 204,
+        "appErrors": 105,
+        "transportErrors": 0,
+        "appErrorRate": 0.5147058823529411,
+        "avgMs": 1156.1440568627445,
+        "p95Ms": 4070.7157349999975,
+        "latencySlo": false,
+        "errorSlo": false
+      },
+      "products.detail": {
+        "methodAndPath": "GET /products/:id",
+        "requests": 1016,
+        "statuses": {
+          "200": 1016
+        },
+        "responses": 1016,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 436.72169055118036,
+        "p95Ms": 1205.943975,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "products.list": {
+        "methodAndPath": "GET /products",
+        "requests": 1016,
+        "statuses": {
+          "200": 1016
+        },
+        "responses": 1016,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 2719.557849606296,
+        "p95Ms": 4771.277275,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "products.search": {
+        "methodAndPath": "GET /search/products",
+        "requests": 1016,
+        "statuses": {
+          "200": 1016
+        },
+        "responses": 1016,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 2934.996166830707,
+        "p95Ms": 5007.42585,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "products.stock": {
+        "methodAndPath": "GET /products/:id/stock",
+        "requests": 1016,
+        "statuses": {
+          "200": 1016
+        },
+        "responses": 1016,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 493.8775617125982,
+        "p95Ms": 1411.9906999999998,
+        "latencySlo": false,
+        "errorSlo": true
+      }
+    }
+  },
+  {
+    "directory": "reports/open-moderate",
+    "firstRequest": "2026-12-08T15:41:36.0339489-03:00",
+    "lastRequest": "2026-12-08T15:42:24.0064877-03:00",
+    "requestsByPhase": {
+      "setup": 2,
+      "journey": 3265,
+      "teardown": 2
+    },
+    "iterations": 541,
+    "droppedIterations": 0,
+    "scriptErrors": 0,
+    "transportErrors": 0,
+    "checksPassed": 6256,
+    "checksFailed": 141,
+    "maxVUs": 34,
+    "dataset": {
+      "notebooks": 218,
+      "smartphones": 216,
+      "headphones": 216,
+      "livros": 216,
+      "calcados": 216
+    },
+    "skipped": {
+      "orders.detail: order_not_confirmed": 104
+    },
+    "endpoints": {
+      "auth.login": {
+        "methodAndPath": "POST /auth/login",
+        "requests": 149,
+        "statuses": {
+          "200": 149
+        },
+        "responses": 149,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 73.128989261745,
+        "p95Ms": 189.89081999999996,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "auth.me": {
+        "methodAndPath": "GET /auth/me",
+        "requests": 149,
+        "statuses": {
+          "200": 149
+        },
+        "responses": 149,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 16.786810738255024,
+        "p95Ms": 102.90619999999998,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "auth.register": {
+        "methodAndPath": "POST /auth/register",
+        "requests": 149,
+        "statuses": {
+          "201": 149
+        },
+        "responses": 149,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 85.06755234899333,
+        "p95Ms": 304.34021999999976,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.add": {
+        "methodAndPath": "POST /cart/items",
+        "requests": 109,
+        "statuses": {
+          "201": 109
+        },
+        "responses": 109,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 13.872819266055046,
+        "p95Ms": 81.52329999999999,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.clear": {
+        "methodAndPath": "DELETE /cart",
+        "requests": 104,
+        "statuses": {
+          "204": 104
+        },
+        "responses": 104,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 10.744995192307696,
+        "p95Ms": 68.68669999999987,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.get": {
+        "methodAndPath": "GET /cart",
+        "requests": 109,
+        "statuses": {
+          "200": 109
+        },
+        "responses": 109,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 8.959622018348623,
+        "p95Ms": 37.90768,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "cart.update": {
+        "methodAndPath": "PATCH /cart/items/:productId",
+        "requests": 109,
+        "statuses": {
+          "200": 109
+        },
+        "responses": 109,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 17.163076146789006,
+        "p95Ms": 90.55157999999997,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "orders.create": {
+        "methodAndPath": "POST /orders",
+        "requests": 109,
+        "statuses": {
+          "201": 5,
+          "503": 104
+        },
+        "responses": 109,
+        "appErrors": 104,
+        "transportErrors": 0,
+        "appErrorRate": 0.9541284403669725,
+        "avgMs": 82.04678256880736,
+        "p95Ms": 213.31507999999982,
+        "latencySlo": true,
+        "errorSlo": false
+      },
+      "orders.detail": {
+        "methodAndPath": "GET /orders/:id",
+        "requests": 5,
+        "statuses": {
+          "200": 5
+        },
+        "responses": 5,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 4.09394,
+        "p95Ms": 9.779819999999999,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "orders.list": {
+        "methodAndPath": "GET /orders",
+        "requests": 109,
+        "statuses": {
+          "200": 72,
+          "503": 37
+        },
+        "responses": 109,
+        "appErrors": 37,
+        "transportErrors": 0,
+        "appErrorRate": 0.3394495412844037,
+        "avgMs": 73.93819816513763,
+        "p95Ms": 135.89867999999987,
+        "latencySlo": true,
+        "errorSlo": false
+      },
+      "products.detail": {
+        "methodAndPath": "GET /products/:id",
+        "requests": 541,
+        "statuses": {
+          "200": 541
+        },
+        "responses": 541,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 12.599390018484296,
+        "p95Ms": 84.4547,
+        "latencySlo": true,
+        "errorSlo": true
+      },
+      "products.list": {
+        "methodAndPath": "GET /products",
+        "requests": 541,
+        "statuses": {
+          "200": 541
+        },
+        "responses": 541,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 724.2403988909425,
+        "p95Ms": 997.1437,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "products.search": {
+        "methodAndPath": "GET /search/products",
+        "requests": 541,
+        "statuses": {
+          "200": 541
+        },
+        "responses": 541,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 1339.4864961182984,
+        "p95Ms": 2091.3564,
+        "latencySlo": false,
+        "errorSlo": true
+      },
+      "products.stock": {
+        "methodAndPath": "GET /products/:id/stock",
+        "requests": 541,
+        "statuses": {
+          "200": 541
+        },
+        "responses": 541,
+        "appErrors": 0,
+        "transportErrors": 0,
+        "appErrorRate": 0,
+        "avgMs": 16.710739741219953,
+        "p95Ms": 96.9104,
+        "latencySlo": true,
+        "errorSlo": true
+      }
+    }
+  }
+]

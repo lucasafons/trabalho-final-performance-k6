@@ -1,0 +1,7 @@
+[
+  {"id":"notebooks","term":"Notebook","category":1,"minPrice":40,"maxPrice":4000,"page":1,"limit":5},
+  {"id":"smartphones","term":"Smartphone","category":2,"minPrice":80,"maxPrice":4500,"page":2,"limit":5},
+  {"id":"headphones","term":"Headphone Wireless","category":3,"minPrice":100,"maxPrice":5000,"page":1,"limit":8},
+  {"id":"livros","term":"Livro JavaScript","category":6,"minPrice":200,"maxPrice":5000,"page":2,"limit":6},
+  {"id":"calcados","term":"Running Shoes","category":10,"minPrice":300,"maxPrice":5000,"page":1,"limit":7}
+]

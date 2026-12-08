@@ -1,0 +1,372 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: test/k6/main.js
+ web dashboard:
+        output: json (reports/open-moderate/metrics.ndjson.gz)
+
+     scenarios: (100.00%) 1 scenario, 140 max VUs, 1m15s max duration (incl. graceful stop):
+              * open: 12.00 iterations/s for 45s (maxVUs: 100-140, exec: openRun, gracefulStop: 30s)
+
+time="2026-12-08T15:41:34-03:00" level=info msg="setup run=4d3142ba-d253-4335-9666-65e12164f3e9 profile=open fixture=5005 stock=602 checkout_limit=300" source=console
+
+Run    [ 100% ] setup()
+open   [   0% ]
+
+running (0m01.9s), 004/100 VUs, 5 complete and 0 interrupted iterations
+open   [   2% ] 004/100 VUs  00.7s/45s  12.00 iters/s
+
+running (0m02.9s), 008/100 VUs, 13 complete and 0 interrupted iterations
+open   [   4% ] 008/100 VUs  01.7s/45s  12.00 iters/s
+
+running (0m03.9s), 012/100 VUs, 21 complete and 0 interrupted iterations
+open   [   6% ] 012/100 VUs  02.7s/45s  12.00 iters/s
+
+running (0m04.9s), 013/100 VUs, 32 complete and 0 interrupted iterations
+open   [   8% ] 013/100 VUs  03.7s/45s  12.00 iters/s
+
+running (0m05.9s), 013/100 VUs, 44 complete and 0 interrupted iterations
+open   [  10% ] 013/100 VUs  04.7s/45s  12.00 iters/s
+
+running (0m06.9s), 017/100 VUs, 52 complete and 0 interrupted iterations
+open   [  13% ] 017/100 VUs  05.7s/45s  12.00 iters/s
+
+running (0m07.9s), 022/100 VUs, 59 complete and 0 interrupted iterations
+open   [  15% ] 022/100 VUs  06.7s/45s  12.00 iters/s
+
+running (0m08.9s), 026/100 VUs, 67 complete and 0 interrupted iterations
+open   [  17% ] 026/100 VUs  07.7s/45s  12.00 iters/s
+
+running (0m09.9s), 023/100 VUs, 82 complete and 0 interrupted iterations
+open   [  19% ] 023/100 VUs  08.7s/45s  12.00 iters/s
+
+running (0m10.9s), 023/100 VUs, 94 complete and 0 interrupted iterations
+open   [  22% ] 023/100 VUs  09.7s/45s  12.00 iters/s
+
+running (0m11.9s), 024/100 VUs, 105 complete and 0 interrupted iterations
+open   [  24% ] 024/100 VUs  10.7s/45s  12.00 iters/s
+
+running (0m12.9s), 022/100 VUs, 119 complete and 0 interrupted iterations
+open   [  26% ] 022/100 VUs  11.7s/45s  12.00 iters/s
+
+running (0m13.9s), 023/100 VUs, 130 complete and 0 interrupted iterations
+open   [  28% ] 023/100 VUs  12.7s/45s  12.00 iters/s
+
+running (0m14.9s), 026/100 VUs, 139 complete and 0 interrupted iterations
+open   [  30% ] 026/100 VUs  13.7s/45s  12.00 iters/s
+
+running (0m15.9s), 028/100 VUs, 149 complete and 0 interrupted iterations
+open   [  33% ] 028/100 VUs  14.7s/45s  12.00 iters/s
+
+running (0m16.9s), 032/100 VUs, 157 complete and 0 interrupted iterations
+open   [  35% ] 032/100 VUs  15.7s/45s  12.00 iters/s
+
+running (0m17.9s), 026/100 VUs, 175 complete and 0 interrupted iterations
+open   [  37% ] 026/100 VUs  16.7s/45s  12.00 iters/s
+
+running (0m18.9s), 027/100 VUs, 186 complete and 0 interrupted iterations
+open   [  39% ] 027/100 VUs  17.7s/45s  12.00 iters/s
+
+running (0m19.9s), 026/100 VUs, 199 complete and 0 interrupted iterations
+open   [  42% ] 026/100 VUs  18.7s/45s  12.00 iters/s
+
+running (0m20.9s), 030/100 VUs, 207 complete and 0 interrupted iterations
+open   [  44% ] 030/100 VUs  19.7s/45s  12.00 iters/s
+
+running (0m21.9s), 029/100 VUs, 220 complete and 0 interrupted iterations
+open   [  46% ] 029/100 VUs  20.7s/45s  12.00 iters/s
+
+running (0m22.9s), 033/100 VUs, 228 complete and 0 interrupted iterations
+open   [  48% ] 033/100 VUs  21.7s/45s  12.00 iters/s
+
+running (0m23.9s), 030/100 VUs, 243 complete and 0 interrupted iterations
+open   [  50% ] 030/100 VUs  22.7s/45s  12.00 iters/s
+
+running (0m24.9s), 027/100 VUs, 258 complete and 0 interrupted iterations
+open   [  53% ] 027/100 VUs  23.7s/45s  12.00 iters/s
+
+running (0m25.9s), 030/100 VUs, 267 complete and 0 interrupted iterations
+open   [  55% ] 030/100 VUs  24.7s/45s  12.00 iters/s
+
+running (0m26.9s), 032/100 VUs, 277 complete and 0 interrupted iterations
+open   [  57% ] 032/100 VUs  25.7s/45s  12.00 iters/s
+
+running (0m27.9s), 028/100 VUs, 293 complete and 0 interrupted iterations
+open   [  59% ] 028/100 VUs  26.7s/45s  12.00 iters/s
+
+running (0m28.9s), 031/100 VUs, 302 complete and 0 interrupted iterations
+open   [  62% ] 031/100 VUs  27.7s/45s  12.00 iters/s
+
+running (0m29.9s), 033/100 VUs, 312 complete and 0 interrupted iterations
+open   [  64% ] 033/100 VUs  28.7s/45s  12.00 iters/s
+
+running (0m30.9s), 028/100 VUs, 329 complete and 0 interrupted iterations
+open   [  66% ] 028/100 VUs  29.7s/45s  12.00 iters/s
+
+running (0m31.9s), 027/100 VUs, 342 complete and 0 interrupted iterations
+open   [  68% ] 027/100 VUs  30.7s/45s  12.00 iters/s
+
+running (0m32.9s), 024/100 VUs, 357 complete and 0 interrupted iterations
+open   [  70% ] 024/100 VUs  31.7s/45s  12.00 iters/s
+
+running (0m33.9s), 028/100 VUs, 365 complete and 0 interrupted iterations
+open   [  73% ] 028/100 VUs  32.7s/45s  12.00 iters/s
+
+running (0m34.9s), 032/100 VUs, 373 complete and 0 interrupted iterations
+open   [  75% ] 032/100 VUs  33.7s/45s  12.00 iters/s
+
+running (0m35.9s), 026/100 VUs, 391 complete and 0 interrupted iterations
+open   [  77% ] 026/100 VUs  34.7s/45s  12.00 iters/s
+
+running (0m36.9s), 025/100 VUs, 404 complete and 0 interrupted iterations
+open   [  79% ] 025/100 VUs  35.7s/45s  12.00 iters/s
+
+running (0m37.9s), 027/100 VUs, 414 complete and 0 interrupted iterations
+open   [  82% ] 027/100 VUs  36.7s/45s  12.00 iters/s
+
+running (0m38.9s), 027/100 VUs, 426 complete and 0 interrupted iterations
+open   [  84% ] 027/100 VUs  37.7s/45s  12.00 iters/s
+
+running (0m39.9s), 032/100 VUs, 433 complete and 0 interrupted iterations
+open   [  86% ] 032/100 VUs  38.7s/45s  12.00 iters/s
+
+running (0m40.9s), 034/100 VUs, 443 complete and 0 interrupted iterations
+open   [  88% ] 034/100 VUs  39.7s/45s  12.00 iters/s
+
+running (0m41.9s), 030/100 VUs, 459 complete and 0 interrupted iterations
+open   [  90% ] 030/100 VUs  40.7s/45s  12.00 iters/s
+
+running (0m42.9s), 030/100 VUs, 471 complete and 0 interrupted iterations
+open   [  93% ] 030/100 VUs  41.7s/45s  12.00 iters/s
+
+running (0m43.9s), 030/100 VUs, 483 complete and 0 interrupted iterations
+open   [  95% ] 030/100 VUs  42.7s/45s  12.00 iters/s
+
+running (0m44.9s), 030/100 VUs, 495 complete and 0 interrupted iterations
+open   [  97% ] 030/100 VUs  43.7s/45s  12.00 iters/s
+
+running (0m45.9s), 030/100 VUs, 507 complete and 0 interrupted iterations
+open   [  99% ] 030/100 VUs  44.7s/45s  12.00 iters/s
+
+running (0m46.9s), 023/100 VUs, 518 complete and 0 interrupted iterations
+open ↓ [ 100% ] 031/100 VUs  45s  12.00 iters/s
+
+running (0m47.9s), 013/100 VUs, 528 complete and 0 interrupted iterations
+open ↓ [ 100% ] 031/100 VUs  45s  12.00 iters/s
+
+running (0m48.9s), 002/100 VUs, 539 complete and 0 interrupted iterations
+open ↓ [ 100% ] 031/100 VUs  45s  12.00 iters/s
+time="2026-12-08T15:42:24-03:00" level=info msg="teardown fixture=5005 initial_stock=602 final_stock=592 removed=true" source=console
+
+
+  █ THRESHOLDS 
+
+    app_error_rate{endpoint:auth.login,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:auth.me,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:auth.register,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:cart.add,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:cart.clear,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:cart.get,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:cart.update,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:orders.create,phase:journey}
+    ✗ 'rate<=0.01' rate=95.41%
+
+    app_error_rate{endpoint:orders.detail,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:orders.list,phase:journey}
+    ✗ 'rate<=0.01' rate=33.94%
+
+    app_error_rate{endpoint:products.detail,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:products.list,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:products.search,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:products.stock,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    app_error_rate{endpoint:status.get,phase:journey}
+    ✓ 'rate<=0.01' rate=0.00%
+
+    dropped_iterations
+    ✓ 'count==0' count=0
+
+    endpoint_duration{endpoint:auth.login,phase:journey}
+    ✓ 'avg<=400' avg=73.12ms
+
+    endpoint_duration{endpoint:auth.me,phase:journey}
+    ✓ 'avg<=400' avg=16.78ms
+
+    endpoint_duration{endpoint:auth.register,phase:journey}
+    ✓ 'avg<=400' avg=85.06ms
+
+    endpoint_duration{endpoint:cart.add,phase:journey}
+    ✓ 'avg<=400' avg=13.87ms
+
+    endpoint_duration{endpoint:cart.clear,phase:journey}
+    ✓ 'avg<=400' avg=10.74ms
+
+    endpoint_duration{endpoint:cart.get,phase:journey}
+    ✓ 'avg<=400' avg=8.95ms
+
+    endpoint_duration{endpoint:cart.update,phase:journey}
+    ✓ 'avg<=400' avg=17.16ms
+
+    endpoint_duration{endpoint:orders.create,phase:journey}
+    ✓ 'avg<=400' avg=82.04ms
+
+    endpoint_duration{endpoint:orders.detail,phase:journey}
+    ✓ 'avg<=400' avg=4.09ms
+
+    endpoint_duration{endpoint:orders.list,phase:journey}
+    ✓ 'avg<=400' avg=73.93ms
+
+    endpoint_duration{endpoint:products.detail,phase:journey}
+    ✓ 'avg<=400' avg=12.59ms
+
+    endpoint_duration{endpoint:products.list,phase:journey}
+    ✗ 'avg<=400' avg=724.24ms
+
+    endpoint_duration{endpoint:products.search,phase:journey}
+    ✗ 'avg<=400' avg=1.33s
+
+    endpoint_duration{endpoint:products.stock,phase:journey}
+    ✓ 'avg<=400' avg=16.71ms
+
+    endpoint_duration{endpoint:status.get,phase:journey}
+    ✓ 'avg<=400' avg=0s
+
+    script_errors
+    ✓ 'count==0' count=0
+
+    transport_error_rate{phase:journey}
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 6397   129.921137/s
+    checks_succeeded...: 97.79% 6256 out of 6397
+    checks_failed......: 2.20%  141 out of 6397
+
+    ✓ auth.login HTTP 200
+    ✓ auth.login conteúdo
+    ✓ fixture.create HTTP 201
+    ✓ fixture.create conteúdo
+    ✓ products.list HTTP 200
+    ✓ products.list conteúdo
+    ✓ products.search HTTP 200
+    ✓ products.search conteúdo
+    ✓ products.detail HTTP 200
+    ✓ products.detail conteúdo
+    ✓ products.stock HTTP 200
+    ✓ products.stock conteúdo
+    ✓ auth.register HTTP 201
+    ✓ auth.register conteúdo
+    ✓ auth.me HTTP 200
+    ✓ auth.me conteúdo
+    ✓ cart.get HTTP 200
+    ✓ cart.get conteúdo
+    ✓ cart.add HTTP 201
+    ✓ cart.add conteúdo
+    ✓ cart.update HTTP 200
+    ✓ cart.update conteúdo
+    ✗ orders.create HTTP 201
+      ↳  4% — ✓ 5 / ✗ 104
+    ✗ orders.list HTTP 200
+      ↳  66% — ✓ 72 / ✗ 37
+    ✓ orders.list conteúdo
+    ✓ cart.clear HTTP 204
+    ✓ cart.clear conteúdo
+    ✓ orders.create conteúdo
+    ✓ orders.detail HTTP 200
+    ✓ orders.detail conteúdo
+    ✓ fixture.delete HTTP 204
+    ✓ fixture.delete conteúdo
+
+    CUSTOM
+    app_error_rate.................................: 4.31%  141 out of 3269
+      { endpoint:auth.login,phase:journey }........: 0.00%  0 out of 149
+      { endpoint:auth.me,phase:journey }...........: 0.00%  0 out of 149
+      { endpoint:auth.register,phase:journey }.....: 0.00%  0 out of 149
+      { endpoint:cart.add,phase:journey }..........: 0.00%  0 out of 109
+      { endpoint:cart.clear,phase:journey }........: 0.00%  0 out of 104
+      { endpoint:cart.get,phase:journey }..........: 0.00%  0 out of 109
+      { endpoint:cart.update,phase:journey }.......: 0.00%  0 out of 109
+      { endpoint:orders.create,phase:journey }.....: 95.41% 104 out of 109
+      { endpoint:orders.detail,phase:journey }.....: 0.00%  0 out of 5
+      { endpoint:orders.list,phase:journey }.......: 33.94% 37 out of 109
+      { endpoint:products.detail,phase:journey }...: 0.00%  0 out of 541
+      { endpoint:products.list,phase:journey }.....: 0.00%  0 out of 541
+      { endpoint:products.search,phase:journey }...: 0.00%  0 out of 541
+      { endpoint:products.stock,phase:journey }....: 0.00%  0 out of 541
+      { endpoint:status.get,phase:journey }........: 0.00%  0 out of 0
+    endpoint_attempts..............................: 3269   66.392402/s
+    endpoint_duration..............................: avg=361.24ms med=46.65ms  p(90)=2s       p(95)=2.01s    p(99)=2.11s    min=0s       max=2.66s    count=3269
+      { endpoint:auth.login,phase:journey }........: avg=73.12ms  med=47.59ms  p(90)=147.04ms p(95)=189.89ms p(99)=376.81ms min=19.72ms  max=396.23ms count=149 
+      { endpoint:auth.me,phase:journey }...........: avg=16.78ms  med=2.68ms   p(90)=66.35ms  p(95)=102.9ms  p(99)=144.39ms min=125.5µs  max=201.21ms count=149 
+      { endpoint:auth.register,phase:journey }.....: avg=85.06ms  med=48.67ms  p(90)=202.66ms p(95)=304.34ms p(99)=462.3ms  min=20.55ms  max=500.05ms count=149 
+      { endpoint:cart.add,phase:journey }..........: avg=13.87ms  med=1.96ms   p(90)=65.3ms   p(95)=81.52ms  p(99)=156.2ms  min=501.9µs  max=207.43ms count=109 
+      { endpoint:cart.clear,phase:journey }........: avg=10.74ms  med=1.59ms   p(90)=25.82ms  p(95)=68.68ms  p(99)=124.31ms min=115.9µs  max=177.57ms count=104 
+      { endpoint:cart.get,phase:journey }..........: avg=8.95ms   med=1.77ms   p(90)=10.98ms  p(95)=37.9ms   p(99)=65.25ms  min=0s       max=309.63ms count=109 
+      { endpoint:cart.update,phase:journey }.......: avg=17.16ms  med=2.77ms   p(90)=56.74ms  p(95)=90.55ms  p(99)=164.33ms min=503.29µs max=225.81ms count=109 
+      { endpoint:orders.create,phase:journey }.....: avg=82.04ms  med=60.99ms  p(90)=163.48ms p(95)=213.31ms p(99)=280.99ms min=50.23ms  max=299.21ms count=109 
+      { endpoint:orders.detail,phase:journey }.....: avg=4.09ms   med=2.69ms   p(90)=8.18ms   p(95)=9.77ms   p(99)=11.05ms  min=1.32ms   max=11.37ms  count=5   
+      { endpoint:orders.list,phase:journey }.......: avg=73.93ms  med=61.48ms  p(90)=108.62ms p(95)=135.89ms p(99)=194.34ms min=51.63ms  max=273.08ms count=109 
+      { endpoint:products.detail,phase:journey }...: avg=12.59ms  med=1.18ms   p(90)=35.84ms  p(95)=84.45ms  p(99)=136.22ms min=0s       max=309.68ms count=541 
+      { endpoint:products.list,phase:journey }.....: avg=724.24ms med=811.74ms p(90)=915.39ms p(95)=997.14ms p(99)=2.54s    min=56.03ms  max=2.66s    count=541 
+      { endpoint:products.search,phase:journey }...: avg=1.33s    med=2s       p(90)=2.05s    p(95)=2.09s    p(99)=2.16s    min=50.06ms  max=2.31s    count=541 
+      { endpoint:products.stock,phase:journey }....: avg=16.71ms  med=1.11ms   p(90)=57.97ms  p(95)=96.91ms  p(99)=202.74ms min=0s       max=227.84ms count=541 
+      { endpoint:status.get,phase:journey }........: avg=0s       med=0s       p(90)=0s       p(95)=0s       p(99)=0s       min=0s       max=0s       count=0   
+    script_errors..................................: 0      0/s
+    skipped_steps..................................: 104    2.112209/s
+    transport_error_rate...........................: 0.00%  0 out of 3269
+      { phase:journey }............................: 0.00%  0 out of 3265
+
+    HTTP
+    http_req_duration..............................: avg=361.24ms med=46.65ms  p(90)=2s       p(95)=2.01s    p(99)=2.11s    min=0s       max=2.66s    count=3269
+      { expected_response:true }...................: avg=373.95ms med=38.37ms  p(90)=2s       p(95)=2.01s    p(99)=2.11s    min=0s       max=2.66s    count=3128
+    http_req_failed................................: 4.31%  141 out of 3269
+    http_reqs......................................: 3269   66.392402/s
+
+    EXECUTION
+    dropped_iterations.............................: 0      0/s
+    iteration_duration.............................: avg=2.18s    med=2.81s    p(90)=3.15s    p(95)=3.3s     p(99)=4.71s    min=122.7ms  max=5.52s    count=541 
+    iterations.....................................: 541    10.987547/s
+    vus............................................: 2      min=0           max=34 
+    vus_max........................................: 100    min=100         max=100
+
+    NETWORK
+    data_received..................................: 2.2 MB 45 kB/s
+    data_sent......................................: 628 kB 13 kB/s
+
+
+
+
+running (0m49.2s), 000/100 VUs, 541 complete and 0 interrupted iterations
+open ✓ [ 100% ] 000/100 VUs  45s  12.00 iters/s
+time="2026-12-08T15:42:24-03:00" level=error msg="thresholds on metrics 'app_error_rate{endpoint:orders.create,phase:journey}, app_error_rate{endpoint:orders.list,phase:journey}, endpoint_duration{endpoint:products.list,phase:journey}, endpoint_duration{endpoint:products.search,phase:journey}' have been crossed"

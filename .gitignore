@@ -1,1 +1,9 @@
 node_modules
+.local-tools/
+.env
+/reports/local-*/
+/reports/compose-*/
+/reports/**/metrics.ndjson.gz
+/reports/**/dashboard.html
+!/reports/closed/dashboard.html
+/reports/api.stderr.log
